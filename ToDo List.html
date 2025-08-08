@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projeto ToDo List</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #00cc77, #009955);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #ffffff;
+    }
+    .project-card {
+      background-color: rgba(0, 0, 0, 0.3);
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+      padding: 25px;
+      max-width: 350px;
+      text-align: center;
+      backdrop-filter: blur(8px);
+    }
+    .project-card img {
+      border-radius: 10px;
+      max-width: 100%;
+      margin-bottom: 20px;
+      border: 3px solid #00cc77;
+      box-shadow: 0 4px 10px rgba(0, 204, 119, 0.6);
+    }
+    .project-card h3 {
+      margin-bottom: 12px;
+      font-size: 1.8rem;
+      color: #e0ffe0;
+      text-shadow: 1px 1px 3px #004d33;
+    }
+    .project-card p {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+      color: #cce5cc;
+      text-shadow: 1px 1px 2px #006633;
+    }
+    .project-card .button {
+      background-color: #00cc77;
+      color: #003311;
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 4px 15px #00cc77cc;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      display: inline-block;
+    }
+    .project-card .button:hover {
+      background-color: #009955;
+      color: #e0ffe0;
+      box-shadow: 0 6px 20px #007744cc;
+    }
+  </style>
+</head>
+<body>
+  <div class="project-card">
+    <img src="https://via.placeholder.com/300x150/00cc77/ffffff?text=Projeto+2" alt="Projeto 2 - ToDo List" />
+    <h3>ToDo List</h3>
+    <p>Aplicativo web simples para organizar tarefas, com armazenamento local e filtros.</p>
+    <a href="https://github.com/seuusuario/todo-list" class="button" target="_blank" rel="noopener">Ver Projeto</a>
+  </div>
+</body>
+</html>
